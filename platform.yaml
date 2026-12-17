@@ -5,21 +5,21 @@ mission: >
   independently, and without unnecessary waiting.
 
 users:
-  - id: 1
+  - id: software-engineers
     name: Software Engineers
     problems:
       - Slow environment provisioning
       - Complex infrastructure setup
       - Dependency on other teams
 
-  - id: 2
+  - id: platform-engineers
     name: Platform Engineers
     problems:
       - Repetitive infrastructure requests
       - Inconsistent deployment standards
       - Difficulty maintaining security and reliability
 
-owner: Platform Engineering Team
+productOwner: Platform Engineering Team
 
 nonGoals:
   - Replacing product engineering teams
