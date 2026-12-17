@@ -19,6 +19,10 @@ users:
       - Inconsistent deployment standards
       - Difficulty maintaining security and reliability
 
-productOwner: Platform Engineering Team
+owner: Platform Engineering Team
 
-non_goals: Replacing product engineering teams
+nonGoals:
+  - Replacing product engineering teams
+  - Building every tool from scratch
+  - Owning application business logic
+  - Removing engineering teams' autonomy
